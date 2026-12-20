@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "oceanbase",
+    "author": "Kevin Ache",
+    "title": "A rack of servers in a server room",
+    "page": "https://unsplash.com/photos/a-rack-of-servers-in-a-server-room-2JJ3wBHu4_0",
+    "imageId": "photo-1695668548342-c0c1ad479aee",
+    "license": "Unsplash License",
+    "variants": [
+      "oceanbase-160.webp",
+      "oceanbase-320.webp",
+      "oceanbase-480.webp",
+      "oceanbase-720.webp",
+      "oceanbase-960.webp"
+    ]
+  },
+  {
+    "slug": "life",
+    "author": "Kelly Sikkema",
+    "title": "A cup of coffee and notebook with pen on desk",
+    "page": "https://unsplash.com/photos/a-cup-of-coffee-and-notebook-with-pen-on-desk-gJykot4THBM",
+    "imageId": "photo-1772588627479-06ac7a264916",
+    "license": "Unsplash License",
+    "variants": [
+      "life-160.webp",
+      "life-320.webp",
+      "life-480.webp",
+      "life-720.webp",
+      "life-960.webp"
+    ]
+  },
+  {
+    "slug": "carousel",
+    "author": "Etienne Girardet",
+    "title": "A bunch of polaroid pictures hanging on a wall",
+    "page": "https://unsplash.com/photos/a-bunch-of-polaroid-pictures-hanging-on-a-wall-KvnZ24QvYKI",
+    "imageId": "photo-1736710744797-781a557ae640",
+    "license": "Unsplash License",
+    "variants": [
+      "carousel-160.webp",
+      "carousel-320.webp",
+      "carousel-480.webp",
+      "carousel-720.webp",
+      "carousel-960.webp"
+    ]
+  },
+  {
+    "slug": "cursor",
+    "author": "Bayu Syaits",
+    "title": "Laptop and phone on a desk with coding software open",
+    "page": "https://unsplash.com/photos/laptop-and-phone-on-a-desk-with-coding-software-open-oYzjGQ7LCVE",
+    "imageId": "photo-1778146476147-5f8d4bd03c79",
+    "license": "Unsplash License",
+    "variants": [
+      "cursor-160.webp",
+      "cursor-320.webp",
+      "cursor-480.webp",
+      "cursor-720.webp",
+      "cursor-960.webp"
+    ]
+  },
+  {
+    "slug": "ruoyi",
+    "author": "Stephen Dawson",
+    "title": "Turned on monitoring screen",
+    "page": "https://unsplash.com/photos/turned-on-monitoring-screen-qwtCeJ5cLYs",
+    "imageId": "photo-1526628953301-3e589a6a8b74",
+    "license": "Unsplash License",
+    "variants": [
+      "ruoyi-160.webp",
+      "ruoyi-320.webp",
+      "ruoyi-480.webp",
+      "ruoyi-720.webp",
+      "ruoyi-960.webp"
+    ]
+  },
+  {
+    "slug": "spring-ai",
+    "author": "Daniil Komov",
+    "title": "Laptop with code, plant, and coffee cup on desk",
+    "page": "https://unsplash.com/photos/laptop-with-code-plant-and-coffee-cup-on-desk-K6Y3xEjRuh0",
+    "imageId": "photo-1763568258129-3e019ef91b75",
+    "license": "Unsplash License",
+    "variants": [
+      "spring-ai-160.webp",
+      "spring-ai-320.webp",
+      "spring-ai-480.webp",
+      "spring-ai-720.webp",
+      "spring-ai-960.webp"
+    ]
+  },
+  {
+    "slug": "weather",
+    "author": "X F (@aizerd)",
+    "title": "Raindrops on a window overlooking a blurry cityscape",
+    "page": "https://unsplash.com/photos/raindrops-on-a-window-overlooking-a-blurry-cityscape-pBmU575Bq34",
+    "imageId": "photo-1779597022027-ddf283a83479",
+    "license": "Unsplash License",
+    "variants": [
+      "weather-160.webp",
+      "weather-320.webp",
+      "weather-480.webp",
+      "weather-720.webp",
+      "weather-960.webp"
+    ]
+  },
+  {
+    "slug": "webmagic",
+    "author": "Anya Chernykh",
+    "title": "Close-up of a delicate spider web with dew drops",
+    "page": "https://unsplash.com/photos/close-up-of-a-delicate-spider-web-with-dew-drops-Fj4FBI8ONeo",
+    "imageId": "photo-1760548873135-748785b2efce",
+    "license": "Unsplash License",
+    "variants": [
+      "webmagic-160.webp",
+      "webmagic-320.webp",
+      "webmagic-480.webp",
+      "webmagic-720.webp",
+      "webmagic-960.webp"
+    ]
+  }
+]

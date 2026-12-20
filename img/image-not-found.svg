@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320" role="img" aria-labelledby="title description">
+  <title id="title">图片暂不可用</title>
+  <desc id="description">浅灰底色上的线条图形，作为暂时无法加载的图片的占位。</desc>
+  <style>
+    .paper { fill: #f0f1f2; }
+    .ink { stroke: #afb3ba; }
+    .accent { fill: #5673b8; }
+    @media (prefers-color-scheme: dark) {
+      .paper { fill: #222427; }
+      .ink { stroke: #5d626b; }
+      .accent { fill: #7c94cd; }
+    }
+  </style>
+  <path class="paper" d="M0 0h480v320H0z"/>
+  <g class="ink" fill="none" stroke-width="1.5">
+    <path d="M204 126h72v60h-72z"/>
+    <path d="m204 174 22-23 20 19 13-12 17 16"/>
+    <circle cx="257" cy="142" r="5"/>
+    <path d="M220 207h40"/>
+  </g>
+  <circle class="accent" cx="240" cy="207" r="2.5"/>
+</svg>
